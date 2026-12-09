@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">RemoteHub</string>
+    <string name="tagline">Curated remote work, companies &amp; nomad tools</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_jobs">Jobs</string>
+    <string name="nav_companies">Companies</string>
+    <string name="nav_resources">Resources</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_search_hint">Search jobs, companies, tools…</string>
+    <string name="action_apply_now">Apply on Site</string>
+    <string name="action_open_careers">Open Careers</string>
+    <string name="action_visit_resource">Open Resource</string>
+    <string name="action_save">Save</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_mark_applied">Mark Applied</string>
+    <string name="action_applied">Applied</string>
+    <string name="action_retry">Retry</string>
+    <string name="error_open_link">Unable to open external link on this device.</string>
+</resources>

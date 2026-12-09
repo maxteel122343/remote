@@ -1,0 +1,8 @@
+{
+  "name": "Remix awesome-remote-job",
+  "description": "Imported from GitHub: maxteel122343/awesome-remote-job",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
